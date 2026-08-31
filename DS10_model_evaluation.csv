@@ -1,0 +1,2 @@
+model,training_rows,test_rows,MAE_kg_ha,RMSE_kg_ha,R2
+Extra Trees Regressor,48000,12000,2107.781629551708,4906.226155535275,0.04926340000965024

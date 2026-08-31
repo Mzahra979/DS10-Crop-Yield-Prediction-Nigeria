@@ -1,0 +1,11 @@
+feature,importance
+soil_clay_pct_est,0.18053697329379081
+soil_organic_carbon_gkg_est,0.17149801433917683
+soil_total_n_gkg_est,0.1631647467604216
+soil_sand_pct_est,0.1515524883526734
+temp_max_clim_c,0.1355844106096362
+soil_ph_h2o_0_20cm_est,0.10746564651100278
+temp_min_clim_c,0.0293967385978865
+annual_rainfall_clim_mm,0.021608645939864314
+mean_temp_clim_c,0.021116134153294296
+rainfall_mm_day_clim,0.018076201442253435
